@@ -19,6 +19,11 @@ Checked for missing values and duplicates (none found).
 ## Recommendations
 - Require approval for discounts above 20%.
 - Review pricing and discounts on Tables.
+- ## Additional Business Insights
+
+1. Copiers generated the highest profit of $55,617.82.
+2. Tables recorded the highest loss of $17,725.48.
+3. The business should review pricing and discount strategies for loss-making products.
 
 ## Dashboard
 ![Dashboard](dashboard.png)
